@@ -1,0 +1,6 @@
+
+body{margin:0;font-family:Arial;background:linear-gradient(135deg,#ff9ac6,#ffd9ea);display:flex;justify-content:center;align-items:center;height:100vh;overflow:hidden}
+.card{background:#fff;padding:30px;border-radius:20px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.2);width:360px}
+button{padding:14px 26px;font-size:20px;border:0;border-radius:12px;margin:8px;cursor:pointer}
+#yes{background:#ff4f8b;color:#fff}#no{background:#777;color:#fff;position:absolute}
+.fade{animation:f .35s}@keyframes f{from{opacity:0}to{opacity:1}}
